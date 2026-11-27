@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Modules\VirtualClass\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Stroke extends Model
+{
+    public $timestamps = false;
+
+    protected $table = 'vc_strokes';
+
+    protected $guarded = ['id', 'school_id'];
+
+    protected function casts(): array
+    {
+        return ['data' => 'array', 'created_at' => 'datetime'];
+    }
+}

@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'required' => 'فیلد :attribute الزامی است.',
+    'string' => 'فیلد :attribute باید متن باشد.',
+    'max' => [
+        'string' => 'فیلد :attribute نباید بیشتر از :max کاراکتر باشد.',
+        'numeric' => 'فیلد :attribute نباید بزرگ‌تر از :max باشد.',
+    ],
+    'min' => [
+        'string' => 'فیلد :attribute باید حداقل :min کاراکتر باشد.',
+        'numeric' => 'فیلد :attribute نباید کوچک‌تر از :min باشد.',
+    ],
+    'integer' => 'فیلد :attribute باید عدد صحیح باشد.',
+    'numeric' => 'فیلد :attribute باید عدد باشد.',
+    'boolean' => 'فیلد :attribute باید صحیح یا غلط باشد.',
+    'date' => 'فیلد :attribute تاریخ معتبر نیست.',
+    'after' => 'فیلد :attribute باید بعد از :date باشد.',
+    'exists' => 'مقدار انتخاب‌شده برای :attribute معتبر نیست.',
+    'unique' => 'این مقدار برای :attribute قبلاً ثبت شده است.',
+    'in' => 'مقدار انتخاب‌شده برای :attribute معتبر نیست.',
+    'email' => 'فیلد :attribute باید ایمیل معتبر باشد.',
+    'attributes' => [
+        'login' => 'شماره موبایل یا ایمیل',
+        'password' => 'رمز عبور',
+        'title' => 'عنوان',
+        'name' => 'نام',
+        'code' => 'کد',
+        'credits' => 'تعداد واحد',
+        'starts_on' => 'تاریخ شروع',
+        'ends_on' => 'تاریخ پایان',
+        'academic_year_id' => 'سال تحصیلی',
+        'stage_id' => 'مقطع',
+        'grade_id' => 'پایه',
+        'capacity' => 'ظرفیت',
+        'type' => 'نوع کلاس',
+        'sort_order' => 'ترتیب',
+        'is_current' => 'سال جاری',
+        'is_active' => 'فعال',
+    ],
+];
